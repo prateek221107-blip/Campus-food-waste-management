@@ -1,0 +1,5 @@
+record_id,date,food_item,prepared,leftover
+1,2026-11-28,Rice,20,8
+2,2026-11-28,Dal,15,2
+3,2026-11-29,Paneer,10,4
+4,2026-11-29,Roti,30,3

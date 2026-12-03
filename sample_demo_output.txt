@@ -1,0 +1,18 @@
+SAMPLE DEMONSTRATION OUTPUT (based on the illustrative CSV file)
+
+========== OVERALL WASTE SUMMARY ==========
+Total quantity prepared : 75.00
+Total quantity leftover : 17.00
+Overall waste percentage: 22.67%
+
+========== FOOD-WISE WASTE RANKING ==========
+1. Rice: 8.00 leftover (40.00% of prepared quantity)
+   Suggestion: Review demand and consider preparing a smaller quantity.
+2. Paneer: 4.00 leftover (40.00% of prepared quantity)
+   Suggestion: Review demand and consider preparing a smaller quantity.
+3. Dal: 2.00 leftover (13.33% of prepared quantity)
+   Suggestion: Monitor this item and compare with future records.
+4. Roti: 3.00 leftover (10.00% of prepared quantity)
+   Suggestion: Monitor this item and compare with future records.
+
+NOTE: The live program calculates the output from the current CSV records.
